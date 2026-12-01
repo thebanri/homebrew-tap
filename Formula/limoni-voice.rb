@@ -1,28 +1,28 @@
 class LimoniVoice < Formula
   desc "Terminal-native, end-to-end encrypted P2P voice chat and screen sharing"
   homepage "https://github.com/thebanri/limoni-voice"
-  version "1.17.11"
+  version "1.18.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/thebanri/limoni-voice/releases/download/v1.17.11/limoni-voice_v1.17.11_darwin_arm64.tar.gz"
-      sha256 "e41c30b89fb8684e5bfb965efc94c292ed5bc3348566b3c04ddeb3fa75438d2a"
+      url "https://github.com/thebanri/limoni-voice/releases/download/v1.18.0/limoni-voice_v1.18.0_darwin_arm64.tar.gz"
+      sha256 "d4256d44e0aa03cdd133d2793ac391bf2fe69aff12a3e23d1e7bbf144f02eedd"
     end
     on_intel do
-      url "https://github.com/thebanri/limoni-voice/releases/download/v1.17.11/limoni-voice_v1.17.11_darwin_amd64.tar.gz"
-      sha256 "a1a9f7a439c468b2b9f60eb1ded1e5c5231580706f858d0e8c59a16fc9353806"
+      url "https://github.com/thebanri/limoni-voice/releases/download/v1.18.0/limoni-voice_v1.18.0_darwin_amd64.tar.gz"
+      sha256 "2db11995c76b7e08bcc99247eac5b7e3a2239945df43c6ec61e4524a9635a548"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thebanri/limoni-voice/releases/download/v1.17.11/limoni-voice_v1.17.11_linux_arm64.tar.gz"
-      sha256 "a7048638551a60556d46d4d1a334bb13b17b085681210e13fdec146945aaa8c0"
+      url "https://github.com/thebanri/limoni-voice/releases/download/v1.18.0/limoni-voice_v1.18.0_linux_arm64.tar.gz"
+      sha256 "d5b5b7730e100c7a9ff90a98f34a1e72527629e32bf14129b7104909cffaef4a"
     end
     on_intel do
-      url "https://github.com/thebanri/limoni-voice/releases/download/v1.17.11/limoni-voice_v1.17.11_linux_amd64.tar.gz"
-      sha256 "2409de37f1f88127e2ba79b4a1ee3933e6089b15804380065c0a1b6c9947512a"
+      url "https://github.com/thebanri/limoni-voice/releases/download/v1.18.0/limoni-voice_v1.18.0_linux_amd64.tar.gz"
+      sha256 "f2becf82ea56584117a0a80fc5b9098f296f8bea32355f65e0276919bc8e6fe5"
     end
   end
 

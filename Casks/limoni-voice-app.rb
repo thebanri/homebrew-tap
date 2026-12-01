@@ -1,9 +1,9 @@
 cask "limoni-voice-app" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.17.11"
-  sha256 arm:   "265086071cbf8115f59d57c6fc4ccf5258eddd228ecc161b0f28cf7e11e32a2c",
-         intel: "c8d12053c30f35bd4e3e894ce35873e1c416cf8cc5ead73c42ab235d54d77eab"
+  version "1.18.0"
+  sha256 arm:   "525b5dd1da12b65075bcf5bda97221b750f11051695905af66b97dc80a86a388",
+         intel: "4b45c9951d8956f509df69c464f1ea08940fe56df1fb168c0703dba37277cd0d"
 
   url "https://github.com/thebanri/limoni-voice/releases/download/v#{version}/Limoni-Voice_v#{version}_macOS_#{arch}.app.zip"
   name "Limoni Voice"
